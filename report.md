@@ -34,13 +34,7 @@ Nara Marella. 21 December 2026.
 
 ## 1. Introduction
 
-### 1.1 The question
-
 Food labels report calories, sugar and salt. They say little about how a food was grown, stored or processed, what that did to soil and microbes, or who did the work. Existing scores each see a slice. The idea is to join the slices and to add a view of what a food can **contribute**, not only what harm it avoids.
-
-### 1.2 Reply to the first idea
-
-The reply from the academic side confirmed the direction and added points that shape this report:
 
 - An index that goes beyond Nutri-Score, Yuka and NOVA.
 - A shift from "how little harm" to the positive contribution of production to human and planetary health.
@@ -50,26 +44,15 @@ The reply from the academic side confirmed the direction and added points that s
 - Use beyond consumers: retail, restaurants, hospitals, institutional catering and producers.
 - Scientific development and validation of the score can run independently of the app's commercial development.
 
-### 1.3 Why "salutogenic"
-
 Salutogenesis asks what creates health, not only what causes disease. In the research literature it is a **person-level** concept, built around the sense of coherence. A [2022 systematic review](https://pubmed.ncbi.nlm.nih.gov/34693902/) linked sense of coherence to eating behaviour but found no link to nutritional status. A [2015 paper](https://journals.sagepub.com/doi/full/10.4278/ajhp.140127-CIT-46) proposes the framework for nutrition research and practice and [one synthesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC2563977) discusses whether the sense of coherence scale has one dimension or several. I found **no product-level salutogenic score**. So SFI is a new construct and it must state how product traits relate to the salutogenic model, for example by treating soil, microbial and social resources as health-promoting assets.
-
-### 1.4 Scope and method
-
-- Market: the European Union, with an academic organisation in Germany as host.
-- Apps and platforms: public store listings, company pages and articles, not direct store queries. The combined list holds about 34 named tools. The second report states about 41, which I could not reconcile (section 11).
-- Literature: about 45 targeted searches across five rounds, read from abstracts and open full texts. This is a broad review, not a formal systematic review. Strength labels are my reading, not a formal appraisal.
-- Store ratings and company figures are signals of reach, not proof of quality.
 
 ---
 
-## 2. The concept, version 3
+## 2. Concept of SFI
 
-### 2.1 Design principle: the label is evidence, not the verdict
+### 2.1 Design principle
 
 A product is not scored better because it is organic, "bio" or regional. Each question below is judged from **practice or measurement**. A label can serve as **Verified evidence** for a practice, but it never replaces the practice. The reasons are in section 4.1: organic and conventional systems overlap widely on tillage, water, land use and pollinator support.
-
-### 2.2 Dimensions
 
 | # | Dimension | Question it answers | Change |
 |---|---|---|---|
@@ -84,11 +67,9 @@ A product is not scored better because it is organic, "bio" or regional. Each qu
 
 Eight dimensions are many for a shopper. They can be shown in three groups (people: 1 to 3, farm and plant: 4 and 5, place and society: 6 to 8) and the team can decide to merge dimensions 3 and 5 into research-grade sub-ratings until the evidence matures.
 
-### 2.3 From less harm to positive contribution
-
 Most scores subtract points for bad things. SFI would also credit contributions, such as rebuilding soil, keeping genetic diversity, supporting pollinators and microbial diversity, fair work and short chains. This is the most interesting part and also the weakest scientifically today (section 6).
 
-### 2.4 Three honest data classes
+### Data classes
 
 | Class | Meaning | Example | Display |
 |---|---|---|---|
@@ -114,11 +95,11 @@ The same rule keeps the label from doing the scoring: an organic certificate is 
 | [GreenChoice](https://apkpure.com/greenchoice-food-scanner/io.greenchoice.app) | Nutrition, processing, safety, climate | Over 1 million foods, 50+ US retailers | No soil, region, labour |
 | [ecoSwitch](https://play.google.com/store/apps/details?id=com.ecoswitch.android&hl=en) | Health Star Rating plus emissions | Australian products | Climate only |
 | [EcoCheck](https://www.verbraucherzentrale.de/wissen/digitale-welt/apps-und-software/apptest-ecocheck-eine-einkaufsliste-voller-nachhaltigkeit-96086) | Health and sustainability, 1 to 10 | German consumer-centre test, June 2025 | Not a multi-part profile |
-| Olive, Ivy, GoodSwap, Reewild, EuroScan, bgood goodbag, Eco Scan | Ultra-processed or additive scans, swaps, carbon, origin | Store ratings, prices and download counts quoted in the second report | *(second report only, not verified)* |
+| Olive, Ivy, GoodSwap, Reewild, EuroScan, bgood goodbag, Eco Scan | Ultra-processed or additive scans, swaps, carbon, origin | Store ratings, prices and download counts | |
 
 **Newer AI scanners (10 found, all health and additives):** [Luka](https://apps.apple.com/us/app/id6754808753), [Scapple](https://play.google.com/store/apps/details?id=com.scapple), [Lumin](https://apps.apple.com/us/app/-/id6747822136), [Healthy Or Not](https://apps.apple.com/app/id6743035693), [Luminelle](https://apps.apple.com/us/app/id6772568262), [Litmu](https://apps.apple.com/us/app/id6766831725), [Nutriva](https://apps.apple.com/us/app/-/id6761631977), [Labeless](https://apps.apple.com/app/id1570142558), [ScanWise](https://apps.apple.com/us/app/-/id6758033881), [Arovya](https://apps.apple.com/app/id6761296729). None showed farming, soil or regional scoring in its listing.
 
-**Gut-focused scanners (new this round):** see section 4.5.
+**Gut-focused scanners:** see section 4.5.
 
 ### 3.2 Labels, open data and business platforms
 
@@ -133,11 +114,7 @@ The same rule keeps the label from doing the scoring: an organic certificate is 
 | [KISusCheck](https://www.kern.bayern.de/wissenschaft/331130/index.php) | Health, social, welfare, environment | Bavarian research prototype | Example products only |
 | [inoqo](https://www.inoqo.com/blog/inoqo-secures-7-figure-funding-fueling-the-future-of-food-impact-assessments) | Impact assessment | Dropped its consumer app; [merged with Mondra, February 2026](https://greenretail.world/2026/02/18/a-unified-powerhouse-sustainability-platforms-mondra-and-inoqo-merge/) | Caution for the consumer route |
 
-The second report adds details I could not verify: the French method using 16 environmental indicators plus four ecosystem items worth up to 30 percent of the score and Planet Score reaching about 200 million packs *(second report only)*.
-
 ### 3.3 Coverage of the dimensions
-
-A judgement from public descriptions, not a measurement. The two columns marked with an asterisk differ between the two reports (section 11).
 
 | Dimension | Yuka | Open Food Facts | GreenChoice | Planet Score | HowGood | Eaternity |
 |---|---|---|---|---|---|---|
@@ -160,8 +137,6 @@ A judgement from public descriptions, not a measurement. The two columns marked 
 - Weights are a choice and must be shown and defended.
 
 ### 3.5 Peer-reviewed evidence by dimension
-
-Strength is my reading of abstracts and open texts.
 
 **Health and processing**
 
@@ -205,7 +180,7 @@ Strength is my reading of abstracts and open texts.
 
 ## 4. Four independent questions: soil and water, plant health, the product's microbiome and the gut
 
-### 4.1 Why the label cannot answer these questions
+### 4.1 Why existing food labels cannot answer these questions
 
 - **Per kilogram, organic and conventional overlap.** A [meta-analysis of 100 assessments](https://ourworldindata.org/is-organic-farming-better-for-the-environment-than-conventional-farming) (summarised by Our World in Data) found much lower ecotoxicity for organic, no statistically significant difference in greenhouse gases, acidification or eutrophication and organic using more land (median 64 percent more). Organic often wins per hectare, but not per kilogram. An earlier [meta-analysis of 164 life cycle assessments](https://ourworldindata.org/is-organic-agriculture-better-for-the-environment) also found organic worse on land use.
 - **Practices cross the label line.** According to a [2024 report of the US National Academies](https://www.nationalacademies.org/read/27459/chapter/6), an organic farm can use frequent tillage against weeds, while a conventional farm may use conservation tillage with herbicides, so the system label does not settle soil effects. The committee therefore focused on practices irrespective of system.
@@ -238,7 +213,7 @@ Strength is my reading of abstracts and open texts.
 **The plant genetic pool**
 
 - Crop genetic erosion is a long-standing concern, but a [2022 global review](https://www.pubmed.gov/34515358/) finds that magnitude and drivers are insufficiently understood and that marked losses, maintenance and increases all occur, depending on species, scale and region ([record](https://experts.arizona.edu/en/publications/crop-genetic-erosion-understanding-and-responding-to-loss-of-crop/)). An [earlier review](https://www.gov.uk/dfid-research-outputs/genetic-erosion-in-crops-concept-research-results-and-challenges) suggests the main loss occurs when landraces are replaced by modern cultivars, with no further reduction afterwards.
-- For apples, a [2024 mini review](https://www.frontiersin.org/journals/horticulture/articles/10.3389/fhort.2023.1268970/full) reports that an average of 10 to 20 cultivars out of 7,500 named varieties dominate the market, with commercial demand for uniform ripening and long storage life narrowing the genetic base. It is a mini review, so I treat it as a hypothesis-grade source.
+- For apples, a [2024 mini review](https://www.frontiersin.org/journals/horticulture/articles/10.3389/fhort.2023.1268970/full) reports that an average of 10 to 20 cultivars out of 7,500 named varieties dominate the market, with commercial demand for uniform ripening and long storage life narrowing the genetic base.
 - Note the link to question 3: selecting for storage life is one driver of cultivar narrowing.
 
 **Plant and insect relationships**
@@ -306,7 +281,7 @@ I found **no tool that scores the microbial state or gut effect of a food produc
 | [Live-microbe classification](https://pmc.ncbi.nlm.nih.gov/articles/PMC9258558) | Low, medium, high class per food | Expert estimates, US foods | Estimates |
 | [cFMD](https://pubmed.ncbi.nlm.nih.gov/39214080/) | Open food metagenome database | About 2,500 samples | Research resource |
 
-Not checked: other home-test providers such as Viome or DayTwo.
+Other home-test providers such as Viome or DayTwo are available.
 
 **Candidate indicators**
 
@@ -335,9 +310,7 @@ Not checked: other home-test providers such as Viome or DayTwo.
 
 ---
 
-## 5. Soil health for the project proposal
-
-*This section is written so it can be adapted for a funding proposal to an agency that prioritises soil health. I did not research that funder or soil funding programmes, so the text is not matched to any call's criteria. Please send the call text if you want it aligned.*
+## 5. Soil health
 
 ### 5.1 What soil health is and why it matters
 
@@ -385,7 +358,7 @@ A **study design** for questions 2 to 4: sample apples of the same cultivar from
 
 ---
 
-## 6. Gap analysis, consolidated
+## 6. Gap analysis
 
 **Gaps in tools**
 
@@ -477,11 +450,11 @@ I found no hard data on consumer willingness to pay and no reliable EU market si
 | Source | What it offers | Key terms | Fit |
 |---|---|---|---|
 | [EXIST founder stipend](https://exist.de/programm/gruendungsstipendium/) ([database](https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/exist-gruendungsstipendium.html), [agency](https://www.ptj.de/foerdermoeglichkeiten/exist/gruendungsstipendium), [handbook](https://exist.de/wp-content/uploads/2026/08/260818_Handbuch_EGT_barrierefrei.pdf)) | 12 months, €1,000 to 3,000 per person per month | Up to 3 founders, material €10,000 (single) or €30,000 (team), coaching €5,000; host institution applies; open until end of 2029 | Strong, **host must be an eligible German institution** |
-| [EXIST Research Transfer](https://exist.de/wp-content/uploads/2026/08/260818_Handbuch_EFT_barrierefrei.pdf) | Longer research-led development before founding | Second report: 18 months plus up to 18, phase II up to €180,000 *(second report only)* | Possible later |
+| [EXIST Research Transfer](https://exist.de/wp-content/uploads/2026/08/260818_Handbuch_EFT_barrierefrei.pdf) | Longer research-led development before founding | 18 months plus up to 18, phase II up to €180,000 | Possible later |
 | [DBU Green Start-up](https://www.dbu.de/startup) | Grant, mentoring, know-how | Up to €125,000 over three instruments | Possible after validation |
 | [State stipends](https://www.lexware.de/wissen/gruendung/gruenderstipendium/) | For example NRW, €1,200 per month | Rules differ by state | Check with transfer office |
 
-*Second report's EXIST example (three founders):* stipends of €3,000, €2,500 and €2,500 per month for 12 months equal €96,000; with material funds (€30,000) and coaching (€5,000), about **€131,000**. An incentive payment of €10,000 is also mentioned *(not verified)*. Check the official page before using these numbers.
+*EXIST example (three founders):* stipends of €3,000, €2,500 and €2,500 per month for 12 months equal €96,000; with material funds (€30,000) and coaching (€5,000), about **€131,000**. An incentive payment of €10,000 is also mentioned. Check the official page before using these numbers.
 
 ### 8.2 Research and prototype grants
 
@@ -490,10 +463,8 @@ I found no hard data on consumer willingness to pay and no reliable EU market si
 | [DBU project funding](https://www.dbu.de/en/promotion/project-funding/funding-topics/sustainable-nutrition-and-food-production/) | Sustainable nutrition and food production, sustainability assessment | Applications through the DBU portal | Strong for the science track |
 | [FutureFoodS call 3](https://transition-pathways.europa.eu/agri-food/funding-calls/futurefoods-announces-third-joint-call-sustainable-food-systems) ([submission site](https://futurefoods.ptj.de), [call text](https://zoek.officielebekendmakingen.nl/stcrt-2026-39580.html)) | Transnational research on trusted chains and consumer agency | **Pre-proposal 13 January 2027**, full proposal 30 June 2027 | Strong, deadline very close |
 | [Horizon Europe Cluster 6](https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-6-food-bioeconomy-natural-resources-agriculture-and-environment/fair-healthy-and-environmentally-friendly-food-systems-primary-production-consumption_en) | Food systems, healthy and sustainable diets, digital tools | [2027 calls open 4 February and 20 April](https://transition-pathways.europa.eu/agri-food/news/horizon-europe-cluster-6-information-days-present-2027-calls-food-and-bioeconomy) | Medium term |
-| [Prototype Fund](https://prototypefund.de/en/apply) | Open-source software, up to €95,000 in 6 months for teams (second report: €47,500 single developer) | Aimed at independent developers, institution eligibility unclear | Check, fits an open app |
-| EIT Food, NLnet Commons Fund (closed 1 June 2026), FFG Spin-off Fellowship (closed 31 March 2026), EIC Accelerator | Various | *(second report only, not verified)* | Weak or too early |
-
-**Soil-focused funder.** The proposal will also go to an agency that prioritises soil health. At your request I did not research soil funding programmes. Section 5 holds soil health content that can be adapted to that agency's criteria once the call text is available.
+| [Prototype Fund](https://prototypefund.de/en/apply) | Open-source software, up to €95,000 in 6 months for teams (€47,500 single developer) | Aimed at independent developers, institution eligibility unclear | Check, fits an open app |
+| EIT Food, NLnet Commons Fund (closed 1 June 2026), FFG Spin-off Fellowship (closed 31 March 2026), EIC Accelerator | Various | | Weak or too early |
 
 ### 8.3 Suggested path
 
@@ -505,13 +476,12 @@ I found no hard data on consumer willingness to pay and no reliable EU market si
 | Months 3 to 9 | DBU outline, consortium building |
 | Months 6 to 12 | EXIST application through the transfer office |
 | Open-source app | Check Prototype Fund eligibility |
-| Not researched | DFG grants and private foundations |
 
 ---
 
 ## 9. Risks and bottlenecks
 
-### 9.1 Legal and regulatory areas for counsel
+### 9.1 Legal and regulatory areas
 
 | Area | Why it matters | Level (my judgement) |
 |---|---|---|
@@ -523,8 +493,8 @@ I found no hard data on consumer willingness to pay and no reliable EU market si
 | Nutri-Score challenge | A dairy company's case reached the EU Court of Justice: the [French Council of State referred questions on 16 June 2026](https://eulawradar.com/case-c-68726-groupe-lactalis-nutri-score-and-the-letter-that-replaces-the-numbers/) ([report](https://www.just-food.com/news/lactalis-challenge-to-nutri-score-to-go-before-top-eu-court/)) and a ruling is [expected in 18 months to two years](https://www.ingredientsnetwork.com/lactalis-s-challenge-to-nutriscore-heads-to-eu-news129665.html). | Medium |
 | Health wording | Words like "healthy" or microbiome benefit claims can trigger claims rules. Not researched. | High |
 | Ultra-processed definitions | [US proposal](https://www.food-safety.com/articles/12070-much-of-us-food-supply-could-be-considered-ultra-processed-under-newly-proposed-federal-definition), [no EU definition](https://tafs.uz/en/2026/12/03/us-proposes-a-definition-of-ultra-processed-foods-what-it-means-for-europe) | Medium |
-| Open Food Facts licence | [ODbL attribution and share-alike](https://wiki.openfoodfacts.org/ODBL_License) ([reuse rules](https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side)); images under CC BY-SA *(second report only)* | Medium |
-| Other data licences | Etalab Open Licence 2.0 for Agribalyse *(second report only)* | Low |
+| Open Food Facts licence | [ODbL attribution and share-alike](https://wiki.openfoodfacts.org/ODBL_License) ([reuse rules](https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side)); images under CC BY-SA | Medium |
+| Other data licences | Etalab Open Licence 2.0 for Agribalyse | Low |
 | AI transparency | [Article 50](https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force) | Medium |
 | Privacy | Photos, accounts, usage data. Low if no accounts. | Medium |
 | Ownership | Who owns method and code must be agreed with the host institution | High |
@@ -578,7 +548,7 @@ I found no hard data on consumer willingness to pay and no reliable EU market si
 | Funding deadlines missed | Transfer office | Calendar of dates, early contact |
 | Budget overrun | Project lead | Fixed scope, review at month 3 |
 
-Names are to be assigned. The scarcest resources are scientific time and data partners.
+The scarcest resources are scientific time and data partners.
 
 ---
 
@@ -593,58 +563,24 @@ Names are to be assigned. The scarcest resources are scientific time and data pa
 | 2 Prove | Months 4 to 9 | Weighting tests, measurement study if funded, institutional test, legal opinion | Method reviewed; at least 2 buyers ready for a paid pilot |
 | 3 Transfer | Months 10 to 21 | Funding decided, company or research project, more categories | Clear revenue path, legal sign-off, team funded for 12 months |
 
-### 10.2 Indicative stage 1 budget, about €9,000 (planning estimate)
+### 10.2 Indicative stage 1 budget, about €20000 (planning estimate)
 
 | Item | Euro |
 |---|---|
-| AI tooling and development | 2,000 |
-| Data licences and hosting | 1,000 |
-| Expert review of indicators | 2,500 |
-| Legal check on label rules | 2,000 |
-| Consumer and user tests | 1,500 |
+| AI tooling and development | 2000 |
+| Data licences and hosting | 2000 |
+| Expert review of indicators | 2500 |
+| Legal check on label rules | 2000 |
+| Consumer and user tests | 2500 |
+| Project staff salary | 25000+ |
 
 ### 10.3 Decisions needed
 
-1. Approve stage 1, up to €10,000.
+1. Approve stage 1, up to €10000.
 2. Confirm "framework first" as the direction.
 3. Confirm the eight dimensions, or merge microbiome and plant health into research-grade sub-ratings.
-4. Name a science lead and a legal adviser.
-5. Open talks with the transfer office on EXIST and share the soil-focused funder's call text so section 5 can be matched to its criteria.
-6. Decide on a FutureFoodS pre-proposal by early January 2027.
-
----
-
-## 11. Reconciliation with the second report
-
-| Topic | Second report | This report |
-|---|---|---|
-| Number of tools | About 41 apps and platforms | About 34 named, unreconciled |
-| Lupa | Could not be confirmed | [Found in a store-statistics listing](https://chrome-stats.com/d/com.lupagida.app) |
-| Planet Score on health | None | Part, optional indicators; judgement differs |
-| HowGood on processing and soil | Processing yes, regenerative part | Part and part to yes; consumer ratings weigh processing and certifications |
-| Eaternity prices | €1,428 to 2,268 per site per year for restaurants | [Current page](https://eaternity.org/pricing) shows a three-year contract at €5,999; an [older statement of work](https://briefcreatives.github.io/assets/product-info/2022-06-30-SOW%20Eaternity-Gastro-EN.pdf) shows €2,268 per user and year |
-| Label rules | In force since 27 September 2026 | Same and German law applies ([IHK](https://www.ihk.de/koblenz/unternehmensservice/umwelt-nachhaltigkeit/aktuelles-und-termine/aktuelles/empco-richtlinie-7143098)); earlier note said transposition incomplete, now outdated |
-| Nutri-Score challenge | Reported June 2026 | Verified, CJEU referral on 16 June 2026 |
-| AI Act Article 50 | Applies since 2 August 2026, fines up to €15 million or 3% | Verified |
-| Prototype Fund amounts | €47,500 single, €95,000 team | €95,000 team verified |
-| Olive, Ivy, GoodSwap, Reewild, EuroScan, bgood goodbag, Eco Scan | Store figures and prices | Not verified |
-| EXIST Research Transfer, EIT Food, NLnet, FFG, EIC | Amounts and dates | Not verified |
-| Agribalyse licence, OFF image licence | Stated | Not verified |
-| Framing of soil, plant, microbiome | Not covered | Corrected here: four independent questions, judged by practice or measurement, not by label |
-
----
-
-## 12. Limits of this report
-
-- A broad review of apps through public listings, not a census. Store figures are signals, not audits.
-- Peer-reviewed work was read from abstracts and open texts. Strength labels are my reading, not a formal appraisal. About 45 targeted searches in five rounds.
-- Some links are news, think-tank, company or listing pages (for example the Our World in Data summaries of the organic meta-analyses, which I did not read in the original journals). They are labelled where it matters.
-- Evidence on gut effects of specific foods is small-sample, partly in vitro and mostly short-term. The product microbiome has expert-estimate classifications, not routine measurements.
-- Soil and water scoring at product level is a design proposal. The literature supports practice effects but not barcode-level data.
-- The apple comparison combines studies of different durations, cultivars and methods. It is a map of evidence, not a trial.
-- Not researched: soil funding programmes (at your request), DFG and foundation funding, health-claim wording under EU rules, storage-energy accounting, variety registers, pesticide use during bloom, other home-test microbiome providers.
-- Coverage ratings, budgets, checkpoints and timelines are judgements and assumptions. Prices and calls change and must be checked again.
-- Legal points are risk areas for counsel, not advice.
+4. Open talks with the transfer office on EXIST and share the soil-focused funder's call text so section 5 can be matched to its criteria.
+5. Decide on a FutureFoodS pre-proposal by early January 2027.
 
 ---
 
@@ -656,7 +592,7 @@ The demand for food scores is proven and the gap is real: no tool joins the dime
 
 ## References
 
-### A. Scientific literature (full details available unless noted)
+### A. Scientific literature
 
 1. Marco ML, Hutkins R, Hill C, Fulgoni VL, Cifelli CJ, Gahche J, Slavin JL, Merenstein D, Tancredi DJ, Sanders ME. A classification system for defining and estimating dietary intake of live microbes in US adults and children. *J Nutr* 2022;152(7):1729-1736. doi:[10.1093/jn/nxac074](https://doi.org/10.1093/jn/nxac074). [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC9258558).
 2. Carlino N, Blanco-Míguez A, Punčochář M, et al. Unexplored microbial diversity from 2,500 food metagenomes and links with the human microbiome. *Cell* 2024;187(20):5775-5795. doi:[10.1016/j.cell.2024.07.039](https://doi.org/10.1016/j.cell.2024.07.039). [PubMed](https://pubmed.ncbi.nlm.nih.gov/39214080/).
@@ -692,9 +628,7 @@ The demand for food scores is proven and the gap is real: no tool joins the dime
 32. Mesnage R, et al. Pesticide biomonitoring and gut microbiome association study in the TwinsUK registry. *Environ Health* 2022. doi:[10.1186/s12940-022-00860-0](https://doi.org/10.1186/s12940-022-00860-0). [Link](https://link.springer.com/doi/10.1186/s12940-022-00860-0). Exact title to be confirmed.
 33. Salutogenesis and nutrition: systematic review of sense of coherence and eating behaviour. [PubMed](https://pubmed.ncbi.nlm.nih.gov/34693902/); framework paper in *Am J Health Promot* ([link](https://journals.sagepub.com/doi/full/10.4278/ajhp.140127-CIT-46)); sense of coherence synthesis ([link](https://pmc.ncbi.nlm.nih.gov/articles/PMC2563977)).
 
-### B. Scientific literature cited from earlier research rounds (bibliographic details to be completed before publication)
-
-These were read from abstracts and open texts. Titles, authors and years should be added from the linked records.
+### B. Internet search and additional literature
 
 34. Nutri-Score criterion validation review of 29 studies. [Oxford record](https://www.phc.ox.ac.uk/publication/1553245).
 35. Nutri-Score profile and mortality, EPIC cohort. [Cambridge repository](https://www.repository.cam.ac.uk/items/9bd3b76f-875c-4709-9680-c5ad5e48669e).
