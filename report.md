@@ -50,28 +50,28 @@ Salutogenesis asks what creates health, not only what causes disease. In the res
 
 A product is not scored better because it is organic, "bio" or regional. Each question below is judged from **practice or measurement**. A label can serve as **Verified evidence** for a practice, but it never replaces the practice. The reasons are in section 4.1: organic and conventional systems overlap widely on tillage, water, land use and pollinator support.
 
-| # | Dimension | Question it answers | Change |
+| # | Dimension | Question it answers | Notes |
 |---|---|---|---|
-| 1 | Human health | Nutrients, fibre, sugars, salt, residues and contaminants | Unchanged |
+| 1 | Human health | Nutrients, fibre, sugars, salt, residues and contaminants | |
 | 2 | Processing and handling | Degree of processing, additives, heat, peeling, **storage time and method** | Widened beyond NOVA |
 | 3 | Microbiome | 3a: does the product retain its own microbial diversity? 3b: does it support gut microbiome diversity? | **New, experimental** |
-| 4 | Soil and water preservation | Do the farming practices protect soil and avoid depleting water? | Replaces "regenerative agriculture" |
+| 4 | Soil and water preservation | Do the farming practices protect soil and avoid depleting water? | "regenerative agriculture" |
 | 5 | Plant health and biodiversity | Does production keep the plant genetic pool and plant and insect relationships intact? | **New** |
-| 6 | Ecological footprint | Climate, land, pollution | Unchanged |
-| 7 | Regionality and seasonality | Origin, season, regional value creation | Unchanged |
-| 8 | Social responsibility | Labour, fair pay, animal welfare | Unchanged |
+| 6 | Ecological footprint | Climate, land, pollution | |
+| 7 | Regionality and seasonality | Origin, season, regional value creation | |
+| 8 | Social responsibility | Labour, fair pay, animal welfare | |
 
 Eight dimensions are many for a shopper. They can be shown in three groups (people: 1 to 3, farm and plant: 4 and 5, place and society: 6 to 8) and we at CCCTIM can decide to merge dimensions 3 and 5 into research-grade sub-ratings.
 
-Most scores subtract points for bad things. SFI would also credit contributions, such as rebuilding soil, keeping genetic diversity, supporting pollinators and microbial diversity, fair work and short chains. This is the most interesting part and also the weakest scientifically today (section 6).
+Most scores subtract points for bad things. SFI would also credit contributions, such as rebuilding soil, keeping genetic diversity, supporting pollinators and microbial diversity, fair work and short chains. This is the most interesting part and also the least scientifically studied.
 
 ### Data classes
 
-| Class | Meaning | Example | Display |
+| Class | Meaning | Example | Display in App |
 |---|---|---|---|
-| **Verified** | From the maker, a certificate, an audit or an official record, with source shown | Farm records of tillage, an irrigation source declaration, a [certificate](https://regenorganic.org/wp-content/uploads/2026/06/2026-02-18-roa-booklet-WEB.pdf) | Solid mark |
-| **Inferred** | Estimated from related data by shown rules or AI | Soil risk from region and crop type; live-microbe class from food type | Hatched mark |
-| **Missing** | No usable data | Actual field practice | Grey, never scored good or bad |
+| **Verified** | From the maker, a certificate, an audit or an official record, with source shown | Farm records of tillage, an irrigation source declaration, a [certificate](https://regenorganic.org/wp-content/uploads/2026/06/2026-02-18-roa-booklet-WEB.pdf) | Green mark |
+| **Inferred** | Estimated from related data by shown rules or AI | Soil risk from region and crop type; live-microbe class from food type | Orange mark |
+| **Missing** | No usable data | Actual field practice | Grey mark, never scored good or bad |
 
 The same rule keeps the label from doing the scoring: an organic certificate is one Verified input among several.
 
@@ -266,8 +266,6 @@ Here "microbiome" means the microbes **living in the food**.
 
 **Tools that score microbiome for food**
 
-I found **no tool that scores the microbial state or gut effect of a food product from measured data**:
-
 | Tool | What it scores | Basis | Limit |
 |---|---|---|---|
 | [ZOE](https://zoe.com/gut-health-test) | Your own gut microbiome score out of 1,000 from a stool test; [Processed Food Risk Scale](https://apps.apple.com/app/id1471632228) for foods | Over 300,000 profiles ([membership](https://zoe.com/en-gb/buymembership): from £9.99 per month, test £149) | Scores a person or processing, not food microbes |
@@ -277,7 +275,8 @@ I found **no tool that scores the microbial state or gut effect of a food produc
 | [Live-microbe classification](https://pmc.ncbi.nlm.nih.gov/articles/PMC9258558) | Low, medium, high class per food | Expert estimates, US foods | Estimates |
 | [cFMD](https://pubmed.ncbi.nlm.nih.gov/39214080/) | Open food metagenome database | About 2,500 samples | Research resource |
 
-To Do. Get more info on home-test providers such as Viome or DayTwo.
+Also read about home-test providers such as Viome or DayTwo.
+I found **no tool that scores the microbial state or gut effect of a food product from measured data**:
 
 **Candidate indicators**
 
@@ -308,6 +307,8 @@ To Do. Get more info on home-test providers such as Viome or DayTwo.
 
 ## 5. Soil health
 
+Soil health is declining across Europe through erosion, compaction and loss of organic matter and biodiversity and consumers cannot currently see which food products come from practices that preserve soil and water. The Salutogenic Food Index (SFI) will make soil and water preservation visible at product level by scoring farming practices, such as tillage, ground cover, crop rotation and irrigation source, rather than relying on organic or conventional labels, which do not reliably distinguish these practices. Every rating will carry an evidence class (verified, inferred or missing) so that uncertainty is shown. A measurement study on apples will test whether practice indicators predict measured soil indicators and product quality.
+
 ### 5.1 What soil health is and why it matters
 
 Soil health describes soil's capacity to support crop production and a wider set of ecosystem services, including water regulation, biodiversity and climate resilience. A [2020 perspective](https://www.nature.com/articles/s43017-020-0080-8) sets out the definition and history of the concept, the services soils provide and the indicators used to measure them ([open text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7116140)).
@@ -331,8 +332,6 @@ Soil health describes soil's capacity to support crop production and a wider set
 - A US National Academies committee has published on [linkages between soil health and human health](https://www.nationalacademies.org/read/27459/chapter/6). I read only its chapter on management practices.
 
 ### 5.5 How SFI handles soil health
-
-> Soil health is declining across Europe through erosion, compaction and loss of organic matter and biodiversity and consumers cannot currently see which food products come from practices that preserve soil and water. The Salutogenic Food Index (SFI) will make soil and water preservation visible at product level by scoring farming practices, such as tillage, ground cover, crop rotation and irrigation source, rather than relying on organic or conventional labels, which do not reliably distinguish these practices. Every rating will carry an evidence class (verified, inferred or missing) so that uncertainty is shown. A measurement study on apples will test whether practice indicators predict measured soil indicators and product quality.
 
 SFI can use three routes, each with its own evidence class:
 
@@ -396,44 +395,11 @@ AI can read labels, match products across databases, estimate missing values and
 
 ### 7.3 Demo prototype
 
-Start with Germany, may be add another EU country, two or three food categories, about 200 products checked by hand, a web app that works on a phone and a short method note. **Assumed budget: €5,000 to 10,000**, excluding team time, scientific work, legal review and data licences at scale. A demo is cheap. A validated score is not.
+Start with Germany, may be add another EU country, two or three food categories, about 200 products checked by hand, a web app that works on a phone and a short method note. **Assumed budget: €5000 to 10000**, excluding team time, scientific work, legal review and data licences at scale.
 
 ### 7.4 Scalability
 
 Software scales. Evidence work, local data, company data and trust do not. Growth will be limited by science and partnerships. The microbiome and soil dimensions would not scale beyond research-grade until measured data exist.
-
-### 7.5 Who might use and pay
-
-| Group | Value | Note |
-|---|---|---|
-| Consumers | Reach, visibility | Low willingness to pay |
-| Food retail | Shelf and private-label tools | Needs data at scale |
-| Producers | Pay to be scored and to improve | [Eaternity-style prices](https://eaternity.org/pricing) show this works |
-| Institutional catering | Steady demand through tenders | Health and climate goals |
-| Hospitals | Menu quality, health goals | Slow buying cycles |
-| Restaurants | Menu scoring | Many small buyers |
-
-I found no hard data on consumer willingness to pay and no reliable EU market size. An early test with business buyers would fill both gaps.
-
-### 7.6 Directions
-
-| Criterion | A. Framework first | B. Consumer app first | C. Institutional tool first |
-|---|---|---|---|
-| Cost to start | Low | Medium | Medium |
-| Speed to users | Slow | Fast | Medium |
-| Revenue chance | Low at first | Low | Best |
-| Legal exposure | Low | High | Medium |
-| Funding fit | Strong | Weak | Medium |
-| Scientific credibility | Strong | Weak | Medium |
-
-**Recommendation: A, with a small demo and one institutional test.** Reasons: the main risks are data and weighting; the [consumer route is crowded and fragile](https://greenretail.world/2026/02/18/a-unified-powerhouse-sustainability-platforms-mondra-and-inoqo-merge/); science and app can be developed separately; and public funding fits a science-first plan.
-
-### 7.7 SWOT
-
-- **Strengths:** clear gap, open data, academic credibility, honest data classes, a distinctive microbiome and soil angle.
-- **Weaknesses:** weak evidence on regeneration and microbiome, no brand or users, small budget, scarce science time.
-- **Opportunities:** research and founder funding, institutional buyers, rules still open, soil-health policy momentum.
-- **Threats:** brand challenges, label rules, large players adding features, overclaiming on microbiome.
 
 ---
 
@@ -459,17 +425,6 @@ I found no hard data on consumer willingness to pay and no reliable EU market si
 | [Horizon Europe Cluster 6](https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-6-food-bioeconomy-natural-resources-agriculture-and-environment/fair-healthy-and-environmentally-friendly-food-systems-primary-production-consumption_en) | Food systems, healthy and sustainable diets, digital tools | [2027 calls open 4 February and 20 April](https://transition-pathways.europa.eu/agri-food/news/horizon-europe-cluster-6-information-days-present-2027-calls-food-and-bioeconomy) | Medium term |
 | [Prototype Fund](https://prototypefund.de/en/apply) | Open-source software, up to €95,000 in 6 months for teams (€47,500 single developer) | Aimed at independent developers, institution eligibility unclear | Check, fits an open app |
 | EIT Food, NLnet Commons Fund (closed 1 June 2026), FFG Spin-off Fellowship (closed 31 March 2026), EIC Accelerator | Various | | Weak or too early |
-
-### 8.3 Suggested path
-
-| When | Action |
-|---|---|
-| Months 0 to 3 | Own funds up to €10,000 for the demo and legal check |
-| By early January 2027 | Decide on a FutureFoodS pre-proposal |
-| Before submission | Adapt section 5 (soil health) to the soil-focused agency's criteria and add the apple measurement study |
-| Months 3 to 9 | DBU outline, consortium building |
-| Months 6 to 12 | EXIST application through the transfer office |
-| Open-source app | Check Prototype Fund eligibility |
 
 ---
 
@@ -649,3 +604,40 @@ The demand for food scores is proven and the gap is real: no tool joins the dime
 56. Open food data and the FoodRepo experience. *Front Nutr* 2018. [Full text](https://frontiersin.org/article/10.3389/fnut.2018.00057/full).
 57. EAT-Lancet Commission 2025 on healthy, sustainable and just food systems. [EAT Forum summary](https://eatforum.org/update/eat-lancet-commission-warns-food-systems-breach-planetary-limits/).
 58. Mancini et al. 2023, social footprint of food. [PDF](https://cris.unibo.it/retrieve/beb83223-ac54-417d-bba8-2fcf11a2e388/Social%20Footprint%201_Mancini%20et%20al%202023.pdf).
+
+---
+
+## Appendix
+
+### 7.5 Who might use and pay
+
+| Group | Value | Note |
+|---|---|---|
+| Consumers | Reach, visibility | Low willingness to pay |
+| Food retail | Shelf and private-label tools | Needs data at scale |
+| Producers | Pay to be scored and to improve | [Eaternity-style prices](https://eaternity.org/pricing) show this works |
+| Institutional catering | Steady demand through tenders | Health and climate goals |
+| Hospitals | Menu quality, health goals | Slow buying cycles |
+| Restaurants | Menu scoring | Many small buyers |
+
+I found no hard data on consumer willingness to pay and no reliable EU market size. An early test with business buyers would fill both gaps.
+
+### 7.6 Directions
+
+| Criterion | A. Framework first | B. Consumer app first | C. Institutional tool first |
+|---|---|---|---|
+| Cost to start | Low | Medium | Medium |
+| Speed to users | Slow | Fast | Medium |
+| Revenue chance | Low at first | Low | Best |
+| Legal exposure | Low | High | Medium |
+| Funding fit | Strong | Weak | Medium |
+| Scientific credibility | Strong | Weak | Medium |
+
+**Recommendation: A, with a small demo and one institutional test.** Reasons: the main risks are data and weighting; the [consumer route is crowded and fragile](https://greenretail.world/2026/02/18/a-unified-powerhouse-sustainability-platforms-mondra-and-inoqo-merge/); science and app can be developed separately; and public funding fits a science-first plan.
+
+### 7.7 SWOT
+
+- **Strengths:** clear gap, open data, academic credibility, honest data classes, a distinctive microbiome and soil angle.
+- **Weaknesses:** weak evidence on regeneration and microbiome, no brand or users, small budget, scarce science time.
+- **Opportunities:** research and founder funding, institutional buyers, rules still open, soil-health policy momentum.
+- **Threats:** brand challenges, label rules, large players adding features, overclaiming on microbiome.
