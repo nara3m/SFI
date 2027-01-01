@@ -26,7 +26,7 @@ Nara Marella. 1 January 2027.
 
 **No tool I found scores these four themes at product level.** Gut-focused apps score a person ([ZOE](https://zoe.com/gut-health-test)) or use nutrient proxies ([Smart Bites](https://apps.apple.com/app/id6446603776)). The data to score them for a barcode mostly do not exist, which is why SFI's verified, inferred and missing classes matter.
 
-**Soil health for the proposal.** Section 5 of this document gives a short description of soil health and ideas to integrate it in SFI.
+Section 5 of this document gives a short description of soil health and ideas to integrate it in SFI.
 
 ---
 
