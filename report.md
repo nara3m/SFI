@@ -1,34 +1,32 @@
-# SalutoFood and the Salutogenic Food Index (SFI)
+# Salutogenic Food Index (SFI)
 
-## Consolidated research report: landscape, evidence, four independent product questions, soil health, funding, risks and plan
+## Existing apps, literature review, reserach directions, soil health, funding, risks and project plan
 
-Nara Marella. 21 December 2026.
+Nara Marella. 1 January 2027.
 
 ---
 
 ## Summary
 
-**The idea.** A scan or photo of a food product returns a profile that shows how good the product is for people, for the farms and plants behind it and for the planet and that is honest about what is known. The score behind it is the Salutogenic Food Index (SFI).
+**App idea.** A scan or photo of a food product returns a profile that shows how good the product is for people, for the farms and plants behind it and for the planet. The score behind it is the Salutogenic Food Index (SFI).
 
 **What is already known**
 
 - Demand for food scanning is proven. [Yuka reports 85 million users](https://yuka.io/wp-content/uploads/Presskit-Yuka.pdf) and more than ten newer AI scanners have appeared, all centred on health and additives ([example](https://apps.apple.com/us/app/id6754808753)).
-- Health scores are well validated. A [review of 29 studies](https://www.phc.ox.ac.uk/publication/1553245) found substantial validation for Nutri-Score and [Food Compass was validated in 47,999 US adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC9681774).
-- Processing evidence is broad but contested ([umbrella review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10899807), [NOVA disputed](https://pmc.ncbi.nlm.nih.gov/articles/PMC13402793)).
+- Health scores and effects are well studied in literature. A [review of 29 studies](https://www.phc.ox.ac.uk/publication/1553245) found substantial validation for Nutri-Score and [Food Compass was validated in 47,999 US adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC9681774).
+- Food processing evidence is not well studied. ([General review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10899807), [NOVA disputed](https://pmc.ncbi.nlm.nih.gov/articles/PMC13402793)).
 - No tool I found covers all dimensions with product-level, verified data and shows which facts are verified, inferred or missing.
 
-**The four independent questions and what the evidence says**
+**SFI should focus on 4 themes**
 
-1. **Soil and water.** Farming practice decides this, not the label. A [2024 expert report](https://www.nationalacademies.org/read/27459/chapter/6) notes that an organic farm can till frequently while a conventional farm uses conservation tillage. A [meta-analysis of 100 assessments](https://ourworldindata.org/is-organic-farming-better-for-the-environment-than-conventional-farming) found no significant difference per kilogram in greenhouse gases, acidification or eutrophication and organic using more land. About [11 percent of non-renewable groundwater used for irrigation is embedded in traded crops](https://www.nasa.gov/science-research/earth-science/nasa-university-study-finds-11-percent-of-disappearing-groundwater-used-to-grow-internationally-traded-food/), a property of crop and region, not of a label.
-2. **Plant health.** Genetic erosion is real in apples, where [10 to 20 cultivars out of 7,500 named varieties dominate the market](https://www.frontiersin.org/journals/horticulture/articles/10.3389/fhort.2023.1268970/full), but a [global review](https://www.pubmed.gov/34515358/) finds the picture mixed, with losses and maintained or increased diversity. For plant and insect relationships, a [meta-analysis of 29 apple studies](https://orbi.uliege.be/handle/2268/344287) shows common pollen limitation and a positive role for wild bees and a [Belgian study](https://agris.fao.org/search/zh/records/6748b3987625988a371fd0a6) found that both organic and integrated orchards hosted lower pollinator diversity than semi-natural grassland.
+1. **Soil and water.** Farming practice decides this. A [2024 expert report](https://www.nationalacademies.org/read/27459/chapter/6) notes that an organic farm can till frequently while a conventional farm uses conservation tillage. A [meta-analysis of 100 assessments](https://ourworldindata.org/is-organic-farming-better-for-the-environment-than-conventional-farming) found no significant difference per kilogram in greenhouse gases, acidification or eutrophication and organic using more land. About [11 percent of non-renewable groundwater used for irrigation is embedded in traded crops](https://www.nasa.gov/science-research/earth-science/nasa-university-study-finds-11-percent-of-disappearing-groundwater-used-to-grow-internationally-traded-food/), a property of crop and region. Existing health score and product labels do not provide this information.
+2. **Plant health.** Genetic erosion is real in all food products. For example in apples, [10 to 20 cultivars out of 7,500 named varieties dominate the market](https://www.frontiersin.org/journals/horticulture/articles/10.3389/fhort.2023.1268970/full). A [global review](https://www.pubmed.gov/34515358/) finds the picture mixed, with losses and maintained or increased diversity. For plant and insect relationships, a [meta-analysis of 29 apple studies](https://orbi.uliege.be/handle/2268/344287) shows common pollen limitation and a positive role for wild bees and a [Belgian study](https://agris.fao.org/search/zh/records/6748b3987625988a371fd0a6) found that both organic and integrated orchards hosted lower pollinator diversity than semi-natural grassland.
 3. **The product's own microbiome.** The best classification of live microbes in foods puts [processed cheese, cooked meats and peeled produce in the lowest class and fermented foods in the highest](https://pmc.ncbi.nlm.nih.gov/articles/PMC9258558). Storage changes the microbial picture and [long cold storage raised surface microbial diversity on apples, including spoilage fungi and a mould toxin](https://pmc.ncbi.nlm.nih.gov/articles/PMC10891703).
-4. **Effect on the gut.** What a person eats shapes the gut microbiota, but the evidence does **not** show that organic apples harm it. A [systematic review](https://pubmed.ncbi.nlm.nih.gov/39101594/) could not conclude that an organic fruit and vegetable diet is healthier and [pesticide residue effects on the gut are an emerging research question](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13500746/). Variety and form appear to matter: [apple varieties changed bacterial diversity differently in a lab colon model](https://pubmed.ncbi.nlm.nih.gov/28538678/) and a [small trial of whole apples and pomace versus juices](https://orbit.dtu.dk/en/publications/the-influence-of-different-apple-based-supplements-on-the-intesti/) saw microbiota changes only with whole apples and pomace.
+4. **Effect on the gut.** What a person eats shapes the gut microbiota. A [systematic review](https://pubmed.ncbi.nlm.nih.gov/39101594/) could not conclude that an organic fruit and vegetable diet is healthier. [Pesticide residue effects on the gut are an emerging research topic](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13500746/). Variety and form appear to matter: [apple varieties changed bacterial diversity differently in a lab colon model](https://pubmed.ncbi.nlm.nih.gov/28538678/) and a [small trial of whole apples and pomace versus juices](https://orbit.dtu.dk/en/publications/the-influence-of-different-apple-based-supplements-on-the-intesti/) saw microbiota changes only with whole apples and pomace.
 
-**No tool I found scores any of these four at product level.** Gut-focused apps score a person ([ZOE](https://zoe.com/gut-health-test)) or use nutrient proxies ([Smart Bites](https://apps.apple.com/app/id6446603776)). The data to score them for a barcode mostly do not exist, which is why SFI's verified, inferred and missing classes matter.
+**No tool I found scores these four themes at product level.** Gut-focused apps score a person ([ZOE](https://zoe.com/gut-health-test)) or use nutrient proxies ([Smart Bites](https://apps.apple.com/app/id6446603776)). The data to score them for a barcode mostly do not exist, which is why SFI's verified, inferred and missing classes matter.
 
-**Soil health for the proposal.** Section 5 gives a short, citable description of soil health and a draft paragraph, written to be adapted for a funder that prioritises soil health.
-
-**Recommendation.** Build the scientific method first, keep the demo app small, test who will pay and run a first measurement study (the apple comparison) as a research work package. Ask the project owners to approve a three month validation stage with up to €10,000 of own funds and a review at the end.
+**Soil health for the proposal.** Section 5 of this document gives a short description of soil health and ideas to integrate it in SFI.
 
 ---
 
@@ -40,17 +38,15 @@ Food labels report calories, sugar and salt. They say little about how a food wa
 - A shift from "how little harm" to the positive contribution of production to human and planetary health.
 - Use of existing international databases, with AI for data integration, product analysis and software development.
 - A consistent distinction between verified manufacturer information, scientifically based inference and missing information.
-- A first prototype within weeks for roughly €5,000 to 10,000.
+- A first prototype for roughly €50000.
 - Use beyond consumers: retail, restaurants, hospitals, institutional catering and producers.
-- Scientific development and validation of the score can run independently of the app's commercial development.
+- Scientific development and validation of the score can run in parallel to app development.
 
 Salutogenesis asks what creates health, not only what causes disease. In the research literature it is a **person-level** concept, built around the sense of coherence. A [2022 systematic review](https://pubmed.ncbi.nlm.nih.gov/34693902/) linked sense of coherence to eating behaviour but found no link to nutritional status. A [2015 paper](https://journals.sagepub.com/doi/full/10.4278/ajhp.140127-CIT-46) proposes the framework for nutrition research and practice and [one synthesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC2563977) discusses whether the sense of coherence scale has one dimension or several. I found **no product-level salutogenic score**. So SFI is a new construct and it must state how product traits relate to the salutogenic model, for example by treating soil, microbial and social resources as health-promoting assets.
 
 ---
 
 ## 2. Concept of SFI
-
-### 2.1 Design principle
 
 A product is not scored better because it is organic, "bio" or regional. Each question below is judged from **practice or measurement**. A label can serve as **Verified evidence** for a practice, but it never replaces the practice. The reasons are in section 4.1: organic and conventional systems overlap widely on tillage, water, land use and pollinator support.
 
@@ -65,7 +61,7 @@ A product is not scored better because it is organic, "bio" or regional. Each qu
 | 7 | Regionality and seasonality | Origin, season, regional value creation | Unchanged |
 | 8 | Social responsibility | Labour, fair pay, animal welfare | Unchanged |
 
-Eight dimensions are many for a shopper. They can be shown in three groups (people: 1 to 3, farm and plant: 4 and 5, place and society: 6 to 8) and the team can decide to merge dimensions 3 and 5 into research-grade sub-ratings until the evidence matures.
+Eight dimensions are many for a shopper. They can be shown in three groups (people: 1 to 3, farm and plant: 4 and 5, place and society: 6 to 8) and we at CCCTIM can decide to merge dimensions 3 and 5 into research-grade sub-ratings.
 
 Most scores subtract points for bad things. SFI would also credit contributions, such as rebuilding soil, keeping genetic diversity, supporting pollinators and microbial diversity, fair work and short chains. This is the most interesting part and also the weakest scientifically today (section 6).
 
@@ -81,11 +77,11 @@ The same rule keeps the label from doing the scoring: an organic certificate is 
 
 ---
 
-## 3. What is already known
+## 3. Existing Apps and Literature Review
 
-### 3.1 Consumer apps
+### 3.1 Consumer Apps
 
-| App | What it scores | Scale and model | Gap against SFI |
+| App | What it scores | Scale and model | Gap that SFI can fill |
 |---|---|---|---|
 | [Yuka](https://yuka.io/wp-content/uploads/Presskit-Yuka.pdf) | Nutrition 60%, additives 30%, organic 10%; French eco grade since 2021 | 85 million users, 15 countries (July 2026) | Little on farming, labour, storage |
 | [CodeCheck](https://www.appbrain.com/app/ch.ethz.im.codecheck) ([store](https://apps.apple.com/de/app/codecheck-product-scanner/id359351047?l=en-GB)) | Ingredient risk, food and cosmetics | Over 5 million Android installs, rating 3.45, paid Plus | Health focus |
@@ -103,7 +99,7 @@ The same rule keeps the label from doing the scoring: an organic certificate is 
 
 ### 3.2 Labels, open data and business platforms
 
-| Product | What it covers | Scale and access | Gap against SFI |
+| Product | What it covers | Scale and access | Gap that SFI can fill |
 |---|---|---|---|
 | [Open Food Facts](https://fr.openfoodfacts.org/scores-and-methodologies) | Nutri-Score, NOVA, Green-Score, forest footprint | Over 3.5 million products, open data | Separate scores, crowdsourced |
 | [Planet Score](https://www.foodnavigator.com/Article/2023/06/08/planet-score-adopts-ultra-processing-metric-to-identify-synthetic-additives) ([2021 launch](https://www.foodnavigator.com/Article/2021/07/29/Planet-Score-New-eco-label-factors-in-pesticides-biodiversity-and-animal-welfare)) | Pesticides, biodiversity, climate, welfare; optional processing, origin, fair pay | French label | No nutrition rating |
@@ -136,9 +132,9 @@ The same rule keeps the label from doing the scoring: an organic certificate is 
 - Consumer-only apps struggle ([inoqo](https://greenretail.world/2026/02/18/a-unified-powerhouse-sustainability-platforms-mondra-and-inoqo-merge/)).
 - Weights are a choice and must be shown and defended.
 
-### 3.5 Peer-reviewed evidence by dimension
+### 3.5 Literature review
 
-**Health and processing**
+**1. Health and processing**
 
 | Topic | What the literature shows | Strength |
 |---|---|---|
@@ -150,7 +146,7 @@ The same rule keeps the label from doing the scoring: an organic certificate is 
 | NOVA | [Reproducibility and heterogeneity disputed](https://pmc.ncbi.nlm.nih.gov/articles/PMC13402793); [cancer certainty low](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13763042/) | Contested |
 | Definitions | [US research definition proposed 2 December 2026](https://www.food-safety.com/articles/12070-much-of-us-food-supply-could-be-considered-ultra-processed-under-newly-proposed-federal-definition); [no EU definition](https://tafs.uz/en/2026/12/03/us-proposes-a-definition-of-ultra-processed-foods-what-it-means-for-europe) | Moving |
 
-**Environment, regeneration, social, data**
+**2. Environment, regeneration, social, data**
 
 | Topic | What the literature shows | Strength |
 |---|---|---|
@@ -162,7 +158,7 @@ The same rule keeps the label from doing the scoring: an organic certificate is 
 | Organic vs conventional crops | [343 publications: higher antioxidants, lower cadmium, residues found about 4 times more often in conventional crops](https://pubmed.ncbi.nlm.nih.gov/24968103/); [open text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4141693/) | Moderate, composition not health effect |
 | Product data | [Open Food Facts quality is best effort](https://wiki.openfoodfacts.org/Quality); [producer label values unverifiable](https://frontiersin.org/article/10.3389/fnut.2018.00057/full) | Known limit |
 
-**Combined indices and consumers**
+**3. Combined indices and consumers**
 
 | Topic | What the literature shows | Strength |
 |---|---|---|
@@ -178,7 +174,7 @@ The same rule keeps the label from doing the scoring: an organic certificate is 
 
 ---
 
-## 4. Four independent questions: soil and water, plant health, the product's microbiome and the gut
+## 4. Four themes of SFI: soil and water, plant health, the product's microbiome and the gut
 
 ### 4.1 Why existing food labels cannot answer these questions
 
@@ -281,7 +277,7 @@ I found **no tool that scores the microbial state or gut effect of a food produc
 | [Live-microbe classification](https://pmc.ncbi.nlm.nih.gov/articles/PMC9258558) | Low, medium, high class per food | Expert estimates, US foods | Estimates |
 | [cFMD](https://pubmed.ncbi.nlm.nih.gov/39214080/) | Open food metagenome database | About 2,500 samples | Research resource |
 
-Other home-test providers such as Viome or DayTwo are available.
+To Do. Get more info on home-test providers such as Viome or DayTwo.
 
 **Candidate indicators**
 
@@ -336,15 +332,13 @@ Soil health describes soil's capacity to support crop production and a wider set
 
 ### 5.5 How SFI handles soil health
 
-SFI does not assume that a barcode identifies a field. It uses three routes, each with its own evidence class:
+> Soil health is declining across Europe through erosion, compaction and loss of organic matter and biodiversity and consumers cannot currently see which food products come from practices that preserve soil and water. The Salutogenic Food Index (SFI) will make soil and water preservation visible at product level by scoring farming practices, such as tillage, ground cover, crop rotation and irrigation source, rather than relying on organic or conventional labels, which do not reliably distinguish these practices. Every rating will carry an evidence class (verified, inferred or missing) so that uncertainty is shown. A measurement study on apples will test whether practice indicators predict measured soil indicators and product quality.
+
+SFI can use three routes, each with its own evidence class:
 
 1. **Verified:** farm records or audited practices (tillage, cover crop, rotation, irrigation source) or a certificate tied to the product.
 2. **Inferred:** crop and region mapped to public soil and water data, shown as an estimate with its rule.
 3. **Missing:** everything else, shown as unknown and never scored good or bad.
-
-**Draft paragraph for a proposal (to adapt):**
-
-> Soil health is declining across Europe through erosion, compaction and loss of organic matter and biodiversity and consumers cannot currently see which food products come from practices that preserve soil and water. The Salutogenic Food Index (SFI) will make soil and water preservation visible at product level by scoring farming practices, such as tillage, ground cover, crop rotation and irrigation source, rather than relying on organic or conventional labels, which do not reliably distinguish these practices. Every rating will carry an evidence class (verified, inferred or missing) so that uncertainty is shown. A measurement study on apples will test whether practice indicators predict measured soil indicators and product quality.
 
 ### 5.6 Research questions and the apple measurement study
 
@@ -358,7 +352,7 @@ A **study design** for questions 2 to 4: sample apples of the same cultivar from
 
 ---
 
-## 6. Gap analysis
+## 6. Gap Analysis
 
 **Gaps in tools**
 
@@ -402,11 +396,11 @@ AI can read labels, match products across databases, estimate missing values and
 
 ### 7.3 Demo prototype
 
-One EU country, two or three food categories, about 200 products checked by hand, a web app that works on a phone and a short method note. **Assumed budget: €5,000 to 10,000**, excluding team time, scientific work, legal review and data licences at scale. A demo is cheap. A validated score is not.
+Start with Germany, may be add another EU country, two or three food categories, about 200 products checked by hand, a web app that works on a phone and a short method note. **Assumed budget: €5,000 to 10,000**, excluding team time, scientific work, legal review and data licences at scale. A demo is cheap. A validated score is not.
 
 ### 7.4 Scalability
 
-Software scales. Evidence work, local data, company data and trust do not. Growth will be limited by science and partnerships, not code. The microbiome and soil dimensions would not scale beyond research-grade until measured data exist.
+Software scales. Evidence work, local data, company data and trust do not. Growth will be limited by science and partnerships. The microbiome and soil dimensions would not scale beyond research-grade until measured data exist.
 
 ### 7.5 Who might use and pay
 
@@ -445,7 +439,7 @@ I found no hard data on consumer willingness to pay and no reliable EU market si
 
 ## 8. Funding
 
-### 8.1 Founder grants (for the spin-off)
+### 8.1 Spin-off, Startup grants
 
 | Source | What it offers | Key terms | Fit |
 |---|---|---|---|
@@ -454,7 +448,7 @@ I found no hard data on consumer willingness to pay and no reliable EU market si
 | [DBU Green Start-up](https://www.dbu.de/startup) | Grant, mentoring, know-how | Up to €125,000 over three instruments | Possible after validation |
 | [State stipends](https://www.lexware.de/wissen/gruendung/gruenderstipendium/) | For example NRW, €1,200 per month | Rules differ by state | Check with transfer office |
 
-*EXIST example (three founders):* stipends of €3,000, €2,500 and €2,500 per month for 12 months equal €96,000; with material funds (€30,000) and coaching (€5,000), about **€131,000**. An incentive payment of €10,000 is also mentioned. Check the official page before using these numbers.
+*EXIST example (three founders):* stipends of €3000, €2500 and €2500 per month for 12 months equal €96000; with material funds (€30000) and coaching (€5000), about **€131000**. An incentive payment of €10000 is also mentioned. Check the official page before using these numbers.
 
 ### 8.2 Research and prototype grants
 
@@ -536,12 +530,12 @@ I found no hard data on consumer willingness to pay and no reliable EU market si
 | Mould toxin in stored produce | [Patulin in stored apples](https://pmc.ncbi.nlm.nih.gov/articles/PMC10891703) | Include safety indicators, avoid "more microbes is better" |
 | Basis of comparison | Per kilogram, calorie or portion can rank differently | Fix and publish the basis |
 
-### 9.5 Owners and mitigations
+### 9.5 Responsible persons and mitigations
 
-| Risk | Owner (role) | Mitigation |
+| Risk | Person | Mitigation |
 |---|---|---|
-| Missing product data | Science lead | Pilot one category, show missing |
-| Evidence on microbiome and soil | Science lead | Research-grade flag, measurement study |
+| Missing product data | Science team | Pilot one category, show missing |
+| Evidence on microbiome and soil | Science team | Research-grade flag, measurement study |
 | Label and claims rules | Legal adviser | Opinion before any seal or index |
 | Harm to users | Project lead | Ethics review |
 | Competitors move first | Project lead | Talks with Planet Score and HowGood |
