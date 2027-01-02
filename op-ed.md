@@ -1,6 +1,8 @@
-# Beyond the Green Letter. 
+# Beyond the Green Letter
 
-## Fixing Food Labels with Honesty.
+## Fixing Food Labels with Honesty
+
+**[Nara Marella](https://contact.n3m.in)**, 2. Jan 2027
 
 Stand in any European supermarket aisle today and you can watch a quiet absurdity unfold. A shopper picks up a box of artificially sweetened, heavily processed breakfast cereal stamped with a reassuring green letter A. Next to it sits a jar of cold-pressed olive oil from a family farm, penalized with a yellow C because it is pure fat. Pull out a smartphone to scan the barcodes with a popular consumer app and the verdict shifts again, flagging an emulsifier while ignoring whether the ingredients were grown in depleted soil half a world away. In a hospital cafeteria across town, a dietitian tries to source nourishing meals for recovering patients, armed with spreadsheets that track calories and unit costs but say nothing about how the food was grown or processed.
 
